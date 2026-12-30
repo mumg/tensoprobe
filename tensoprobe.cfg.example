@@ -1,0 +1,11 @@
+# TensoProbe • EBB42 CAN V1.1 • P8 I2C в режиме GPIO
+# EBBCan должно совпасть с именем вашей секции [mcu EBBCan].
+# Нужна поддержка CS1237 в Klipper на хосте и в прошивке EBB.
+# Стендовое измерение без движений и изменения назначения концевиков.
+[load_cell]
+sensor_type: cs1237
+sclk_pin: EBBCan:PB3
+dout_pin: EBBCan:PB4
+sample_rate: 1280
+gain: 128
+reference_output: False

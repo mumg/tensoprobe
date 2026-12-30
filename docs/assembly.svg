@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="542" viewBox="0 0 1380 542" font-family="Arial, Helvetica, sans-serif"><rect width="1380" height="542" fill="#f3f6f9"/>
+<text x="54" y="47" text-anchor="start" font-size="26" fill="#142e43" font-weight="700">TensoProbe    /    Монтаж со стороны меди</text>
+<text x="1326" y="46" text-anchor="end" font-size="18" fill="#142e43" font-weight="500">46 × 10,4 мм    •    шаг 2,54 мм    •    без сверления</text>
+<rect x="115" y="152" width="1150" height="260" rx="1" fill="#144b48"/>
+<rect x="127.5" y="168.25" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="19" y="180.75" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="238" y="191.75" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">E+</text>
+<rect x="127.5" y="231.75" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="19" y="244.25" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="238" y="255.25" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">E−</text>
+<rect x="127.5" y="295.25" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="19" y="307.75" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="238" y="318.75" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">A−</text>
+<rect x="127.5" y="358.75" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="19" y="371.25" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="238" y="382.25" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">A+</text>
+<rect x="79" y="155" width="33" height="254" rx="3" fill="#192432"/>
+<rect x="1162.5" y="168.25" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="1192.5" y="180.75" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="1142" y="191.75" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">5V</text>
+<rect x="1162.5" y="231.75" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="1192.5" y="244.25" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="1142" y="255.25" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">GND</text>
+<rect x="1162.5" y="295.25" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="1192.5" y="307.75" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="1142" y="318.75" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">PB3</text>
+<rect x="1162.5" y="358.75" width="90" height="37" rx="3" fill="#efc66d"/>
+<rect x="1192.5" y="371.25" width="168.5" height="12" rx="3" fill="#b29b63"/>
+<text x="1142" y="382.25" text-anchor="middle" font-size="16" fill="#fff" font-weight="600">PB4</text>
+<rect x="1268" y="155" width="33" height="254" rx="3" fill="#192432"/>
+<text x="165" y="114" text-anchor="middle" font-size="19" fill="#142e43" font-weight="600">J1    /    мост</text>
+<text x="1265" y="114" text-anchor="middle" font-size="19" fill="#142e43" font-weight="600">J2    /    P8</text>
+<rect x="463.0" y="249.375" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="463.0" y="281.125" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="463.0" y="312.875" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="463.0" y="344.625" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="587.0" y="249.375" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="587.0" y="281.125" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="587.0" y="312.875" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="587.0" y="344.625" width="40" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="496.0" y="243.5" width="98" height="122" rx="3" fill="#16262d"/>
+<circle cx="512.0" cy="260.5" r="6" fill="#efc66d"/>
+<text x="545.0" y="304.5" text-anchor="middle" font-size="17" fill="#ffffff" font-weight="600">U1</text>
+<text x="545.0" y="326.5" text-anchor="middle" font-size="15" fill="#c4d2d3" font-weight="600">CS1237</text>
+<rect x="886.7499999999999" y="190.5" width="36" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="886.7499999999999" y="238.5" width="36" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="934.7499999999999" y="214.5" width="36" height="15" rx="3" fill="#c4d2d3"/>
+<rect x="910.7499999999999" y="186.0" width="36" height="72" rx="3" fill="#16262d"/>
+<text x="928.7499999999999" y="227.0" text-anchor="middle" font-size="15" fill="white" font-weight="600">U2</text>
+<circle cx="918.7499999999999" cy="198.0" r="4" fill="#efc66d"/>
+<rect x="997.5" y="197.5" width="30" height="49" rx="3" fill="#ced8d6"/>
+<rect x="999.5" y="205.8" width="26" height="32.4" rx="3" fill="#cf985b"/>
+<text x="1012.5" y="227.0" text-anchor="middle" font-size="14" fill="#10212c" font-weight="700">C1</text>
+<rect x="838.75" y="197.5" width="30" height="49" rx="3" fill="#ced8d6"/>
+<rect x="840.75" y="205.8" width="26" height="32.4" rx="3" fill="#cf985b"/>
+<text x="853.75" y="227.0" text-anchor="middle" font-size="14" fill="#10212c" font-weight="700">C2</text>
+<rect x="658.75" y="240.375" width="30" height="49" rx="3" fill="#ced8d6"/>
+<rect x="660.75" y="248.675" width="26" height="32.4" rx="3" fill="#cf985b"/>
+<text x="673.75" y="269.875" text-anchor="middle" font-size="14" fill="#10212c" font-weight="700">C3</text>
+<rect x="396.25" y="213.75" width="30" height="49" rx="3" fill="#ced8d6"/>
+<rect x="398.25" y="222.05" width="26" height="32.4" rx="3" fill="#cf985b"/>
+<text x="411.25" y="243.25" text-anchor="middle" font-size="14" fill="#10212c" font-weight="700">C4</text>
+<rect x="396.25" y="312.5" width="30" height="49" rx="3" fill="#ced8d6"/>
+<rect x="398.25" y="320.8" width="26" height="32.4" rx="3" fill="#cf985b"/>
+<text x="411.25" y="342.0" text-anchor="middle" font-size="14" fill="#10212c" font-weight="700">C5</text>
+<rect x="273.0" y="294.25" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="286.2" y="296.25" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="315.0" y="318.25" text-anchor="middle" font-size="14" fill="white" font-weight="700">R1</text>
+<rect x="273.0" y="356.5" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="286.2" y="358.5" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="315.0" y="380.5" text-anchor="middle" font-size="14" fill="white" font-weight="700">R2</text>
+<rect x="778.0" y="356.5" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="791.2" y="358.5" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="820.0" y="380.5" text-anchor="middle" font-size="14" fill="white" font-weight="700">R3</text>
+<rect x="983.5" y="295.0" width="38" height="84" rx="3" fill="#ced8d6"/>
+<rect x="985.5" y="308.2" width="34" height="57.599999999999994" rx="3" fill="#202930"/>
+<text x="1002.5" y="342.0" text-anchor="middle" font-size="14" fill="white" font-weight="700">R4</text>
+<rect x="656.75" y="356.5" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="669.95" y="358.5" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="698.75" y="380.5" text-anchor="middle" font-size="14" fill="white" font-weight="700">R5</text>
+<rect x="718.0" y="195.0" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="731.2" y="197.0" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="760.0" y="219.0" text-anchor="middle" font-size="14" fill="white" font-weight="700">R6</text>
+<rect x="1056.25" y="199.0" width="84" height="38" rx="3" fill="#ced8d6"/>
+<rect x="1069.45" y="201.0" width="57.599999999999994" height="34" rx="3" fill="#202930"/>
+<text x="1098.25" y="223.0" text-anchor="middle" font-size="14" fill="white" font-weight="700">R7</text>
+<text x="315" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">C4   100 нФ</text>
+<text x="535.0" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">U1   CS1237</text>
+<text x="720.0" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R6   0 Ω</text>
+<text x="835.0" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">C2   2,2 мкФ</text>
+<text x="947.4999999999999" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">U2   3,3 В</text>
+<text x="1041.25" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">C1   2,2 мкФ</text>
+<text x="1150.0" y="114" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R7   4,7 Ω</text>
+<text x="302.5" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R1, R2   100 Ω</text>
+<text x="435.0" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">C5   10 нФ</text>
+<text x="610.0" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">C3   100 нФ</text>
+<text x="717.5" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R5   47 кΩ</text>
+<text x="847.5" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R3   68 Ω</text>
+<text x="1002.5" y="451" text-anchor="middle" font-size="15" fill="#142e43" font-weight="600">R4   68 Ω</text>
+<text x="690" y="508" text-anchor="middle" font-size="17" fill="#142e43" font-weight="500">Золотая точка обозначает вывод 1.   Обе гребёнки лежат плашмя, пластиковые планки вынесены за торцы.</text>
+</svg>
